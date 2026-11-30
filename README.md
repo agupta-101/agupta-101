@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi there, I'm Aryan Gupta 👋
 
-<!--
-**agupta-101/agupta-101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student and aspiring developer exploring programming, AI, and 3D design. Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Up To
+- 🌱 Currently learning: **Python**, **3D Modelling**, and **how to use AI**
+- 💻 Building: Small projects, scripts, and 3D assets
+
+---
+
+### 🛠️ Languages & Tools
+- **Languages:** Python
+- **Focus Areas:** 3D Modelling, Artificial Intelligence
+- **Tools:** OpenSCAD, Thonny, Google Colab, Gemini/Claude/Antigravity
+
+---
+
+### 📫 How to Reach Me
+- **GitHub:** [@agupta-101](https://github.com/agupta-101)
+- **Email:** [word2aryan@gmail.com](mailto:word2aryan@gmail.com)
