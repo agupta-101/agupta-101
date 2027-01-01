@@ -18,5 +18,5 @@ I'm a student and aspiring developer exploring programming, AI, and 3D design. W
 ---
 
 ### 📫 How to Reach Me
-- **GitHub:** [@agupta-101](https://github.com/agupta-101)
+- **GitHub (Checked more often):** [@agupta-101](https://github.com/agupta-101)
 - **Email:** [word2aryan@gmail.com](mailto:word2aryan@gmail.com)
